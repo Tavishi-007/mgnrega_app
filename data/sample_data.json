@@ -1,0 +1,24 @@
+{
+  "districts": [
+    {
+      "district_id": 101,
+      "district_name": "Example District A",
+      "current_workers": 1200,
+      "prev_workers": 980,
+      "avg_workers": 1050,
+      "current_wages": 450000,
+      "prev_wages": 380000,
+      "avg_wages": 410000
+    },
+    {
+      "district_id": 102,
+      "district_name": "Example District B",
+      "current_workers": 320,
+      "prev_workers": 410,
+      "avg_workers": 375,
+      "current_wages": 98000,
+      "prev_wages": 110000,
+      "avg_wages": 104000
+    }
+  ]
+}

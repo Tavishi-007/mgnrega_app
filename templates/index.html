@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MGNREGA District Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>MGNREGA — District Snapshot</h1>
+    <p class="hint">Select your district to see easy-to-understand info. Big text, simple visuals.</p>
+
+    <div id="controls">
+      <label for="district">District:</label>
+      <select id="district"></select>
+      <button id="btn-view">Show</button>
+    </div>
+
+    <div id="card-area" aria-live="polite"></div>
+
+    <div id="chart-area"></div>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
